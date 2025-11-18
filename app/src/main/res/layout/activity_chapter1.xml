@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/chap1bg"
+    tools:context=".Chapter1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2.5"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="10.5">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/tv_chap1"
+            android:paddingLeft="20dp"
+            android:paddingRight="30dp"
+            android:textColor="#1e3c5d"
+            android:textSize="11sp"
+            android:justificationMode="inter_word"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:weightSum="2">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="40dp"
+            android:layout_marginRight="56dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#7F9BB9"
+            android:paddingTop="3dp"
+            android:text="Back"
+            android:onClick="back"
+            android:textColor="#1e3c5d"
+            android:textSize="14sp"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="40dp"
+            android:layout_marginRight="56dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#7F9BB9"
+            android:paddingTop="3dp"
+            android:text="Next"
+            android:onClick="next"
+            android:textColor="#1e3c5d"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
